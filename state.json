@@ -1,7 +1,6 @@
 {
   "seen": {
     "https://coinpedia.org/feed/": [
-      "d3be846870c819753557120ac0e839ee2a3b926b",
       "5648ed1708275d6527a676bbad2fddd2bb59a344",
       "7844fffc189854a5bd2008c26ee5391d4efabff2",
       "6fa6e9334e42a720af8541c5caab0366f33d32ce",
@@ -500,7 +499,8 @@
       "5636225f5a4a663732567b9cb01f9b59e0556b9e",
       "b7f7c593090e44c4d20c4cfeee022ce2433fd3cc",
       "52ee134ff28f8f63df64a8321aeb0ec945441c9e",
-      "46e77e1440d1b4fbcd01a8903d26f8512bd2a9a3"
+      "46e77e1440d1b4fbcd01a8903d26f8512bd2a9a3",
+      "49ae3bc34f110bccdc9cb7c4c3a074b4830e8e3e"
     ],
     "https://cryptonews.com/news/feed/": [
       "49c405c3b530b9a9d7d8016d11ec15d6df640280",
@@ -1005,9 +1005,6 @@
       "f84d1c5b284a6d779011f3965f496b829752ee80"
     ],
     "https://feeds.bloomberg.com/markets/news.rss": [
-      "2daa539713b3b1b7cff150f33a79ff9165366012",
-      "f976df7c7d4adaf9def35e7c8965b5488c092c73",
-      "3fa683a2f2ee50ed500b6c4bc728db705e9d408e",
       "ae251ce1ed0226ce3494f91167faa7bc3dc3f275",
       "55dcca8d25137f8a15c874a6fb94ca2d2fd3a959",
       "1af8e0a0246cabddc0168f27db52b2f4e1056e98",
@@ -1504,7 +1501,10 @@
       "d679fe1ecc6fe837dddb406cba821feb4bca0c57",
       "a4d58d1fb7be45b861535291abbf8d79c0fb1d29",
       "9ba6a80b1b434a0042e49156852b2800747bfb1b",
-      "49b4b783bfb6ce06ba3b6a10d78d5f1ce6c82336"
+      "49b4b783bfb6ce06ba3b6a10d78d5f1ce6c82336",
+      "b4288adc55663d34ca3b1322a4ad671eb519ca82",
+      "ddc83b2437dbb4c94510eb00e1bc9f2cb7f8a5fc",
+      "e2bb8dede028e783f5f247ca6f2ea2a3f5916369"
     ],
     "https://feeds.content.dowjones.io/public/rss/mw_marketpulse": [
       "98cada0f66f2d94e70f2da93e4f50195486238c8",
@@ -2569,16 +2569,6 @@
       "4986e43153f83a119bba91987091bc73fb7797af"
     ],
     "https://www.investing.com/rss/news.rss": [
-      "3443c94015a453887c7f5f2b74a448c161ad0795",
-      "f782bf846f5838e3d156aca6aeac78aa944934d7",
-      "853bfddc13742ff0f0b27f96a2ea7d2c8b9ba3c8",
-      "bf4331800b20435f6610a072d91a314c4bf1fd5c",
-      "7cb7583bc402c46fb5f99c8482b19b0cd76a9f04",
-      "522a67af5e809e9c03b37265c3e3432a3d1246e9",
-      "9d4841a2cf3f00ce819620b0b38194e3901c11fb",
-      "505ae9aafc8ec341468383c3ffdac5c287d3be51",
-      "ba0e13e67522b8bf003d11e9fd88818917a642cf",
-      "e9357d7a57ed93a4c4f4728f75e12a1beaece097",
       "24b89fe9f4fd0e7298fd87bbd833eaa872b318af",
       "566f97b7b2b79e04c988ee6debd116fcca72fd3d",
       "62b9c3e57a8d22274acb6102f1ab2b32a3839ae7",
@@ -3068,7 +3058,17 @@
       "ddd70eee33ea240da57498c0b2b2c9c23ea477c3",
       "ae86ff8384771834b528c2ab72e7f0bd8ad9cf76",
       "7637184d56e9e2597bde8d8d9e1b284b7e116ae6",
-      "3e8bc3fb69f0b761ca312f48360c3dcac522dc70"
+      "3e8bc3fb69f0b761ca312f48360c3dcac522dc70",
+      "a8fb50e9e00c7299211b69db4fb5550211ed864b",
+      "a3f728c1e1c50b5c2352a730401e472fbfb31b60",
+      "5adbf461e4ddf4f19ce2cba75e78a17a98f1b54c",
+      "788c4f3484bf12a11ae496f4ea5dae4e8ba14d1c",
+      "3f62d9d06ae9212fdb6f8b7710c512d0b1b9a0bc",
+      "c6ab08e896f84082ca0d198ca6243199382cb048",
+      "cb5d921aec1c120bbcb9eca389b7d722516b70e4",
+      "738665bb20e9f82d9f514257d0bc28763594ab42",
+      "0b3e8b2549348e91b18b7c6366d83144d6e43aed",
+      "30753487cf8e88d27df9d7fa64a2cebe060e6490"
     ]
   }
 }
